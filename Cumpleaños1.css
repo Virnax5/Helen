@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at top, #1a001f, #000);
+  overflow: hidden;
+  color: white;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.container {
+  text-align: center;
+  z-index: 2;
+  padding: 20px;
+  max-width: 700px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #ff9bd5;
+  text-shadow: 0 0 10px #ff4fa3, 0 0 20px #ff4fa3;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #ffd6ec;
+  margin-bottom: 25px;
+}
+
+.message-box {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 25px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.25);
+  margin-bottom: 20px;
+}
+
+.message-box p {
+  margin: 12px 0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: white;
+}
+
+.final {
+  font-size: 1.2rem;
+  color: #ffb6e6;
+  font-weight: bold;
+}
+
+button {
+  background: linear-gradient(45deg, #ff4fa3, #ff80c0);
+  border: none;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(255, 79, 163, 0.5);
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.hidden {
+  display: none;
+}
+
+#specialMessage {
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  animation: fadeIn 0.8s ease;
+}
+
+#specialMessage p {
+  margin: 10px 0;
+  font-size: 1rem;
+  color: #ffe6f4;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: #ff8bd1;
+  border-radius: 50%;
+  opacity: 0.8;
+  box-shadow: 0 0 8px #ff8bd1;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
